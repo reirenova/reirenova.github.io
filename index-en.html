@@ -13,6 +13,7 @@
     <nav aria-label="Main navigation">
       <a href="#work">My work</a>
       <a href="router-qa-en.html">Full case study</a>
+      <a href="#pet-project">My tool</a>
       <a class="language" href="index.html" lang="ru">RU</a>
     </nav>
   </header>
@@ -43,6 +44,16 @@
         <div class="step" role="listitem"><span>04</span><strong>Deploy and test</strong><small>Smoke, regression, telemetry</small></div>
       </div>
       <p class="section-note">If a check found another issue, I returned to the logs and repeated the cycle: adjust the fix, rebuild, install, and run the checks again.</p>
+    </section>
+
+    <section class="section" id="pet-project">
+      <div class="section-heading"><p class="eyebrow">Independent pet project</p><h2>I built my own OpenWrt QA tool from scratch.</h2></div>
+      <div class="case-grid">
+        <article class="case-card"><span class="number">01 · Smoke checks</span><h3>Read-only checks over SSH</h3><p>The CLI checks firmware metadata and uptime, routing, processes, interfaces, and optional ping targets. It creates a concise Markdown report and never includes raw log lines.</p></article>
+        <article class="case-card"><span class="number">02 · Traffic sampling</span><h3>Metrics during a manual run</h3><p>A separate mode records interface RX/TX counters to CSV while you perform a scenario. It only reads device state: it does not flash, reboot, or change router settings.</p></article>
+      </div>
+      <p class="case-copy">This is a separate personal project written from scratch. It contains no company source, scripts, configuration, or test cases; it demonstrates my own approach to QA automation.</p>
+      <a class="button" href="https://github.com/reirenova/openwrt-qa-harness">View the code on GitHub <span aria-hidden="true">↗</span></a>
     </section>
 
     <section class="approach" id="approach">
